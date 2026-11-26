@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a432469a_5e4062cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-11-26T19:42:19Z",
+      "side": 1,
+      "message": "Don\u0027t notice any of the instabilites we had back then anymore, and with this commit the video is also very fluent",
+      "revId": "1654e671e3e80d614112f4a33000625f47dc7a4d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
