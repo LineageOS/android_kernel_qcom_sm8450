@@ -16,6 +16,23 @@
       "message": "Don\u0027t notice any of the instabilites we had back then anymore, and with this commit the video is also very fluent",
       "revId": "1654e671e3e80d614112f4a33000625f47dc7a4d",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "071bef08_30cfefeb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-11-28T01:59:25Z",
+      "side": 1,
+      "message": "going to send these UVC commits before the 1st when we merge -lts\nobjections, if any pls",
+      "revId": "1654e671e3e80d614112f4a33000625f47dc7a4d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
