@@ -141,6 +141,24 @@
       "parentUuid": "23956026_b5ce70b0",
       "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30d77645_3993e430",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-15T21:19:06Z",
+      "side": 1,
+      "message": "You pushed it to a common kernel and are insisting that it should be allowed, when based on our guidelines it is not. I\u0027m not being harsh, I\u0027m being honest.",
+      "parentUuid": "5572f959_ad6a597e",
+      "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
