@@ -69,6 +69,24 @@
       "parentUuid": "1ea5be76_2f15d234",
       "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "533258b6_e9074069",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-15T20:52:06Z",
+      "side": 1,
+      "message": "Even then, it should be respecting the original author when all the changes are from one person",
+      "parentUuid": "7b4058ef_532e1b76",
+      "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
