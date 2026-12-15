@@ -16,6 +16,24 @@
       "message": "Kernel \"ricing\"?",
       "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ea5be76_2f15d234",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-15T20:50:13Z",
+      "side": 1,
+      "message": "Although it can fit a \u0027ricing\u0027 definition, this change does NOT hits any criteria listed as not allowed to submit (it does NOT replace I/O schedulers and CPU governors, only changes tasks placement choice via hook, replacing, mostly, code that originates from mainline linux), and indeed verifiebly boosts perfomance on all tested Taro (sm8450) targets to squeeze a little more juice out of them. The change (engine) itself is written by a respected and known kernel developer (Sultan Alsawaf, https://github.com/kerneltoast), it has a LONG history of being used to boost pixels perfomance on his kernel for wide range of targets, and it were used on my unofficial builds for more than 1 year with no additional issues reported. Does not break any ABI, and it is very small. Just... try it, give it a shot, pleae. For me personally, this change is one I\u0027d like to try to submit the most, out of all \u0027riceing\u0027 I did with 5.10 on my end. This is indeed very worthy and improving change, you can see benefits with naked eyes already after booting into system. I hope this does not get immidiately rejected. Please consider it",
+      "parentUuid": "ea60c803_1b18e1ad",
+      "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
