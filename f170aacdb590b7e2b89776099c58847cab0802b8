@@ -34,6 +34,23 @@
       "parentUuid": "ea60c803_1b18e1ad",
       "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94b119b8_f9c764f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-15T20:50:24Z",
+      "side": 1,
+      "message": "In addition to @extremext@lineageos.org https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#kernel",
+      "revId": "f170aacdb590b7e2b89776099c58847cab0802b8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
