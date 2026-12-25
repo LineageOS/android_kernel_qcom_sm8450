@@ -16,6 +16,23 @@
       "message": "1.12 released like day ago so instead of 1.10 i just updated it to 1.12 further",
       "revId": "fdafa74b91e2a32a393d54d3147a4a03e650d01f",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cf0b3a1_6b843408",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-25T20:55:25Z",
+      "side": 1,
+      "message": "Pick the commits from upstream sources, this patch will not be accepted",
+      "revId": "fdafa74b91e2a32a393d54d3147a4a03e650d01f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
