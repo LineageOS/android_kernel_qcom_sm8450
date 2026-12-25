@@ -33,6 +33,23 @@
       "message": "Pick the commits from upstream sources, this patch will not be accepted",
       "revId": "fdafa74b91e2a32a393d54d3147a4a03e650d01f",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb2f8ee4_ba1e111f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-25T20:56:18Z",
+      "side": 1,
+      "message": "I want the original authors and commits if it\u0027s even going to be considered",
+      "revId": "fdafa74b91e2a32a393d54d3147a4a03e650d01f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
