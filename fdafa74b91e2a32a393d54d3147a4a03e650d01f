@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99da4491_b0a504d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-25T20:53:56Z",
+      "side": 1,
+      "message": "1.12 released like day ago so instead of 1.10 i just updated it to 1.12 further",
+      "revId": "fdafa74b91e2a32a393d54d3147a4a03e650d01f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
